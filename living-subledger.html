@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>구독료 수첩 개인정보처리방침 · Subscription Notebook Privacy Policy</title>
+<style>
+:root{--paper:#faf8f1;--ink:#28231e;--accent:#923822;--soft:#5b615b;--rule:#d6d9d2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-wrap:anywhere}
+main{max-width:45rem;margin:auto;padding:0 clamp(1.25rem,5vw,3rem)}
+article{padding:1.4rem 0 3rem}
+article[lang=ko]{word-break:keep-all;letter-spacing:-.018em}
+article+article{border-top:2px solid var(--ink)}
+header,header span{display:flex;align-items:center;gap:.65rem}
+header{justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:.85rem;font-weight:700}
+header svg{flex:none}
+a{padding:.55rem .25rem;font-size:.9rem;color:var(--accent);text-underline-offset:.28em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1{margin:2.2rem 0 .6rem;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.25;letter-spacing:-.045em}
+.meta,footer{color:var(--soft);font-size:.89rem;line-height:1.65}
+.lead{margin:1.8rem 0 2rem;font-size:1.12rem;font-weight:600;color:var(--accent)}
+section{margin-top:1.8rem}
+h2{font-size:1.16rem;line-height:1.45;letter-spacing:-.025em;margin:0 0 .6rem}
+p{margin:0 0 .8rem}
+footer{border-top:1px solid var(--rule);padding-top:.85rem;margin-top:2.4rem}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1b19;--ink:#f0f3ed;--accent:#ffb29a;--soft:#b8bfb7;--rule:#40443e}}
+@media print{:root{--paper:white;--ink:black;--accent:black;--soft:#333;--rule:#aaa}header a{display:none}article+article{break-before:page}h2{break-after:avoid}body{font-size:11pt}main{max-width:none;padding:0}}
+</style>
+</head>
+<body>
+<main>
+<article id="ko" lang="ko" aria-labelledby="title-ko">
+<header>
+  <span><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#9c3f28"/><path fill="#faf8f1" d="M16,11h29q3,0 3,3v37h-32z"/><path stroke="#9c3f28" stroke-width="2" d="M21,11v40 M26,22h15 M26,27h15 M26,38h9"/></svg>구독료 수첩</span>
+  <a href="#en" lang="en" hreflang="en">English</a>
+</header>
+<h1 id="title-ko">개인정보처리방침</h1>
+<p class="meta">운영자 동글소프트<br><time datetime="2026-12-13">시행일 2026년 12월 13일</time></p>
+<p class="lead">구독료 수첩은 사용자가 입력한 기록을 기기에 저장합니다. 회원가입이 필요 없으며, 다른 통화로 환산할 때는 외부 서비스에 환율을 조회합니다.</p>
+<section>
+<h2>장부에 저장하는 정보</h2>
+<p>구독 이름, 요금과 통화, 결제 주기와 날짜, 분류, 결제 수단에 적은 문구, 실제 청구액과 요금 변경 내역을 저장합니다. 이 정보로 결제 일정과 지출을 계산합니다. 앱에서 결제를 실행하거나 구독을 직접 해지할 수는 없습니다. 사용 날짜와 시간은 사용 통계에 활용합니다.</p>
+<p>앱은 은행·카드사 계정에서 거래 내역을 가져오거나 구독 서비스에 접속해 사용량을 추적하지 않습니다. 결제 수단에는 카드 번호나 비밀번호 대신 구분하기 쉬운 별칭을 적어 주세요.</p>
+</section>
+<section>
+<h2>환율 조회</h2>
+<p>환산에 필요한 환율이 기기에 없을 때 Frankfurter의 api.frankfurter.dev에 HTTPS로 요청합니다. 원래 통화와 기준통화의 코드, 조회 기간의 시작일과 종료일을 보냅니다. 종료일은 결제일이나 조회 기준일이며 시작일은 그보다 10일 전입니다.</p>
+<p>서비스 제공자는 연결 과정에서 IP 주소 등 통신 정보를 볼 수 있습니다. 구독 이름, 금액, 결제 수단과 사용 기록은 보내지 않습니다. 서비스의 요청 정보 처리와 보관은 해당 제공자의 정책에 따릅니다.</p>
+<p>환율은 다시 사용할 수 있도록 기기에 저장합니다. 장부에 필요한 결제일 환율을 유지하고, 날짜가 바뀐 뒤 앱에서 환율 자료를 정리할 때 더 이상 필요하지 않은 임시 환율을 지웁니다.</p>
+</section>
+<section>
+<h2>알림과 홈 화면 위젯</h2>
+<p>결제 알림을 켜면 선택한 시각과 결제 일정을 기기에 저장합니다. 알림 권한을 허용하면 구독 이름, 예정일 또는 금액이 잠금 화면 등에 보일 수 있습니다. 앱의 구독 설정이나 Android 알림 설정에서 변경할 수 있습니다.</p>
+<p>위젯은 선택한 구독과 사용 횟수를 표시하며 기록 버튼을 누르면 사용 내역을 기기에 추가합니다. 홈 화면을 보는 사람에게도 표시될 수 있습니다.</p>
+</section>
+<section>
+<h2>내보내기와 백업</h2>
+<p>장부는 동글소프트 서버로 전송되거나 자동으로 클라우드에 백업되지 않습니다. 백업을 저장하면 사용자가 입력한 암호로 기기에서 암호화하고 선택한 위치에 저장합니다. 동글소프트는 백업 암호를 복구할 수 없습니다.</p>
+<p>결제 내역 CSV에는 구독 이름, 분류, 결제 수단, 날짜, 통화와 금액 등이 포함됩니다. CSV는 암호화되지 않습니다. 파일을 저장하거나 다른 앱으로 전달할 때 위치와 수신자를 확인하세요.</p>
+</section>
+<section>
+<h2>보관 기간과 삭제</h2>
+<p>장부에서 기록을 확인·수정하거나 삭제할 수 있습니다. 구독을 중단해도 이전 기록은 남습니다. 기록은 직접 삭제할 때까지 기기에 보관되며 Android 설정에서 앱 데이터를 지우거나 앱을 삭제하면 기기의 장부와 설정, 환율 자료가 삭제됩니다.</p>
+<p>내보낸 CSV와 백업, 다른 앱에 전달한 사본은 해당 위치에서 따로 삭제해야 합니다. 직접 선택한 클라우드 저장 위치에는 해당 서비스의 보관 정책이 적용됩니다.</p>
+</section>
+<section>
+<h2>문의 및 변경 안내</h2>
+<p>개인정보 처리에 관한 질문이나 열람·정정·삭제 요청은 동글소프트 고객지원(<a href="mailto:donglesoft.kr@gmail.com">donglesoft.kr@gmail.com</a>)으로 보내 주세요. 문의 시 백업 암호나 민감한 기록은 보내지 마세요.</p>
+<p>처리방침이 바뀌면 이 페이지에서 변경 내용과 시행일을 안내합니다.</p>
+</section>
+<footer>동글소프트 <span aria-hidden="true">·</span> kr.donglesoft.subledger</footer>
+</article>
+<article id="en" lang="en" aria-labelledby="title-en">
+<header>
+  <span><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#9c3f28"/><path fill="#faf8f1" d="M16,11h29q3,0 3,3v37h-32z"/><path stroke="#9c3f28" stroke-width="2" d="M21,11v40 M26,22h15 M26,27h15 M26,38h9"/></svg>Subscription Notebook</span>
+  <a href="#ko" lang="ko" hreflang="ko">한국어</a>
+</header>
+<h1 id="title-en">Privacy Policy</h1>
+<p class="meta">Operator · 동글소프트<br><time datetime="2026-12-13">Effective December 13, 2026</time></p>
+<p class="lead">Subscription Notebook stores the records you enter on your device. No account is required. When a currency conversion is needed, the app may request exchange rates from an external service.</p>
+<section>
+<h2>Your ledger</h2>
+<p>The app stores subscription names, prices, currencies, billing schedules, categories, payment method labels, actual charges and price changes. It uses this information to calculate payment dates and expenses. The app cannot make payments or cancel subscriptions for you. Usage dates and durations are used for statistics.</p>
+<p>The app does not retrieve bank or card transactions or connect to subscription services to track your activity. Use a nickname for payment methods. Do not enter card numbers or passwords.</p>
+</section>
+<section>
+<h2>Exchange rates</h2>
+<p>If a rate is not cached, the app sends an HTTPS request to Frankfurter at api.frankfurter.dev. The request includes the source and base currency codes and a date range ending on the payment or reference date and starting ten days earlier.</p>
+<p>The service can see connection details such as your IP address. Subscription names, amounts, payment method labels and usage logs are not sent. The provider’s own policies govern its handling and retention of request data.</p>
+<p>The app saves rates locally for reuse. It keeps relevant billing rates and removes unneeded temporary quotes when it next cleans the cache after the day changes.</p>
+</section>
+<section>
+<h2>Reminders and widgets</h2>
+<p>When reminders are enabled, the app saves your chosen time and payment schedule locally. If you allow notifications, your subscription name, payment date or amount may appear on the lock screen. Adjust reminder settings in the app or change notification permissions in Android settings.</p>
+<p>A widget can show the selected subscription and its usage count. Tapping its log button adds a usage entry on your device. Anyone who sees your home screen may see widget details.</p>
+</section>
+<section>
+<h2>Exports and backups</h2>
+<p>Your ledger is not sent to 동글소프트 servers or automatically backed up to the cloud. Manual backups are encrypted on your device using a password you enter and saved where you choose. 동글소프트 cannot recover the password.</p>
+<p>Payment CSV files can include names, categories, payment method labels, dates, currencies and amounts. CSV files are not encrypted. Check the destination and recipients when saving or sharing these files.</p>
+</section>
+<section>
+<h2>Retention and deletion</h2>
+<p>You can review, edit or delete entries in your ledger. Stopping a subscription leaves its history intact. Records stay on the device until deleted. Clearing app data in Android settings or uninstalling the app removes the local ledger, settings and cached exchange rates.</p>
+<p>Delete exported CSV files, backups and copies sent to other apps separately. If you select a cloud storage provider, its retention policy applies to the copy it holds.</p>
+</section>
+<section>
+<h2>Contact and changes</h2>
+<p>For privacy questions or requests to access, correct or delete your data, email Donglesoft at <a href="mailto:donglesoft.kr@gmail.com">donglesoft.kr@gmail.com</a>. Do not include your backup password or sensitive records.</p>
+<p>We will post changes to this policy and their effective dates on this page.</p>
+</section>
+<footer>동글소프트 <span aria-hidden="true">·</span> kr.donglesoft.subledger</footer>
+</article>
+</main>
+</body>
+</html>
